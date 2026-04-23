@@ -9,16 +9,14 @@ Design and simulation of a High Pass Filter.
 - Gain:
 
 ## Tools Used
-- (LTspice / MATLAB)
+- Xschem
 
 ## Theory
 Cutoff Frequency:
 fc = 1 / (2πRC)
 
 ## Results
-- Frequency Response (Bode Plot)
-- Output Waveform
+- Magnitude Response (Bode Plot)
+- Phase Response
 
-## How to Run
-1. Open simulation file
-2. Run AC analysis
+
